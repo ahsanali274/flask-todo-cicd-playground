@@ -1,0 +1,32 @@
+# CODEOWNERS for the playground repo.
+#
+# Save this file as either:
+#   .github/CODEOWNERS   (preferred; keeps the repo root clean)
+#   CODEOWNERS           (also valid)
+#   docs/CODEOWNERS      (also valid)
+#
+# Reviewers must have WRITE access to the repo to be assignable.
+# The LAST matching pattern wins (different from .gitignore semantics).
+#
+# Replace the @-handles below with your actual GitHub username (or a team you
+# belong to). For a solo playground repo, replace every entry with @ahsanali274.
+
+# Default owner: catches anything not matched by a more specific rule.
+*                                       @ahsanali274
+
+# Application source. In a real repo this would be @arbisoft/app-team.
+/sample-app/                            @ahsanali274
+
+# Container build files. In a real repo this would be @arbisoft/platform.
+/modules/05-containers/lab/             @ahsanali274
+
+# CI/CD changes. Touchy; route to the platform team and (in real life) security.
+/.github/                               @ahsanali274
+/.github/workflows/                     @ahsanali274
+
+# Pre-commit config. Affects every contributor's local workflow.
+/.pre-commit-config.yaml                @ahsanali274
+
+# CODEOWNERS itself. Changes to who owns what should be reviewed by the same
+# people who already own the repo.
+/.github/CODEOWNERS                     @ahsanali274
